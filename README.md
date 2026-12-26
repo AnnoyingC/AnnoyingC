@@ -1,11 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/morpho-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/morpho-light.svg">
-  <img width="100%" alt="Lie Troksky · Open source · Web graphics and developer tools" src="./assets/morpho-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/day.svg">
+  <img width="100%" alt="Lie Troksky · Web graphics and developer tools" src="./assets/day.svg">
 </picture>
-<a href="https://www.nature.com/articles/s41598-020-62770-w#Fig6"><img width="100%" src="./assets/morpho-fig6.jpg" alt="Morpho cypris butterfly wing under the microscope at 50°, 60° and 70° azimuth"></a>
-
-<p align="center"><sub><i>Morpho cypris</i> · <a href="https://www.nature.com/articles/s41598-020-62770-w#Fig6">Fig. 6</a> © Barrera-Patiño et al., <i>Scientific Reports</i> (2020) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub></p>
 
 ### [SceneCV](https://github.com/AnnoyingC/scene-cv)
 
